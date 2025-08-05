@@ -1,0 +1,12 @@
+
+@font-face {
+    font-family: notosans;
+    src: url('./NotoSans-Regular.ttf') format('ttf');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    font-family: notosans, sans-serif;
+}

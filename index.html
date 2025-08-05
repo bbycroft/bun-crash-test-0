@@ -1,0 +1,16 @@
+
+<html lang="en">
+    <head>
+        <title>Bun crash repro (html -> css -> font file)</title>
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+        Bun crash test. Basic repro: 
+        <ol>
+            <li>index.html references main.css, which references font file</li>
+            <li>start with <code>bun index.html</code></li>
+            <li>edit css file a few times</li>
+            <li>crash</li>
+        </ol>
+    </body>
+</html>
